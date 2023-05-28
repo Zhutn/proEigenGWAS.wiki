@@ -2,7 +2,7 @@
   
 **Citation:** Chen, G.B., S.H. Lee, ZX Zhu, B Benyamin, MM Robinson, EigenGWAS: finding loci under selection through genome-wide association studies of eigenvectors in structured populations, [**_Heredity_**, 2016, 117:51-61](https://www.nature.com/articles/hdy201625)
 
-A new scalable implementation for biobank-scale data EigenGWAS is available at [**HERE**](https://github.com/gc5k/proEigenGWAS/archive/refs/heads/master.zip). 
+A new scalable implementation for biobank-scale data EigenGWAS is available at [**HERE**](https://github.com/Zhutn/proEigenGWAS/archive/refs/heads/master.zip). 
 
 **Citation:** Zhu, TN, et al, proEigenGWAS: A scalable and fast software to detect genomic signatures of natural selection in biobank-scale data
 
